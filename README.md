@@ -75,7 +75,7 @@ for the tradeoffs between the two approaches.
 
 > [!NOTE]
 > Your repo's URL will be something like this:
-> `https://github.com/<your_github_username>/kickstart.nvim.git`
+> `https://github.com/geordannysp/nvim.git`
 
 You likely want to remove `nvim-pack-lock.json` from your repo's `.gitignore`
 file too - it's ignored in the kickstart repo to make maintenance easier, but
